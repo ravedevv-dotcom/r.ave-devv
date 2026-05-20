@@ -1,0 +1,6 @@
+{
+  "name": "rave devv",
+  "description": "Premium AI Revenue Agency helping businesses increase revenue and save time with elegant agentic systems, predictive intelligence, and operational automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
